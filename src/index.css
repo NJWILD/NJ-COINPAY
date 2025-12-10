@@ -1,0 +1,37 @@
+@import "tailwindcss";
+.marquee-wrapper {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.marquee {
+  display: inline-flex;
+  animation: marquee 30s linear infinite;
+}
+
+.marquee span {
+  padding-right: 2rem; /* space between items */
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@theme {
+  --font-monteCarlo: "MonteCarlo", cursive;
+  --font-instruSerif: "Instrument Serif", serif;
+  --font-montez: "Montez", cursive;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-montserratAlt: "Montserrat Alternates", sans-serif;
+  --font-lucky: "Luckiest Guy", cursive;
+}
+
+* {
+  scroll-behavior: smooth;
+}
